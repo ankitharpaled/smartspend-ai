@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartSpend AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>SmartSpend AI</h1>
+
+        <div class="summary">
+
+            <div class="card">
+                <h3>Total Income</h3>
+                <p id="income">₹50000</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expense</h3>
+                <p id="expense">₹0</p>
+            </div>
+
+            <div class="card">
+                <h3>Remaining Balance</h3>
+                <p id="balance">₹50000</p>
+            </div>
+
+        </div>
+
+        <div class="form-section">
+
+            <h2>Add Expense</h2>
+
+            <input type="text" id="expenseName" placeholder="Expense Name">
+
+            <input type="number" id="expenseAmount" placeholder="Amount">
+
+            <select id="expenseCategory">
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Bills</option>
+            </select>
+
+            <button onclick="addExpense()">Add Expense</button>
+
+        </div>
+
+        <div class="table-section">
+
+            <h2>Expense List</h2>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Amount</th>
+                        <th>Category</th>
+                    </tr>
+                </thead>
+
+                <tbody id="expenseTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="insights">
+
+            <h2>AI Insights</h2>
+
+            <p id="insightText">
+                Your spending is under control this month.
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
